@@ -6,7 +6,7 @@ descargables de la aplicación de escritorio; el código fuente no está aquí.
 ## Descargar
 
 Ve a [Releases](https://github.com/SergeiCuevas/kinodraft-releases/releases/latest) y descarga
-`Kinodraft-Setup-<versión>.exe` (Windows 10 y 11, 64 bits).
+`Kinodraft-Setup.exe` (Windows 10 y 11, 64 bits).
 
 ## Al instalar
 
